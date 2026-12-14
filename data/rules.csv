@@ -1,0 +1,4 @@
+rule_id,condition
+R1,Volume Flow RateRMS (10 s average deviation) <= -4.09
+R2,Volume Flow RateRMS (10 s average deviation) > -4.09 AND Accelerometer2RMS (10 s average deviation) <= 1.51 AND Thermocouple (10 s average deviation) <= -4.11
+R3,Volume Flow RateRMS (10 s average deviation) > -4.09 AND Accelerometer2RMS (10 s average deviation) > 1.51 AND Temperature (10 s variability) > 0.15

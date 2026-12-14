@@ -1,0 +1,197 @@
+{
+  "summary": {
+    "backend": "templates",
+    "accuracy": 0.55,
+    "by_category": {
+      "aggregation": "5/8",
+      "boolean": "0/1",
+      "lookup": "4/5",
+      "multi-hop": "1/4",
+      "negation": "0/1",
+      "ranking": "1/1"
+    },
+    "seconds": 0.3
+  },
+  "details": [
+    {
+      "id": 1,
+      "question": "How many alerts were raised in total?",
+      "gold": "SELECT (COUNT(?a) AS ?n) WHERE { ?a a sf:AlertEpisode }",
+      "category": "aggregation",
+      "correct": true,
+      "predicted": "SELECT (COUNT(?a) AS ?alerts) WHERE { ?a a sf:AlertEpisode }",
+      "error": ""
+    },
+    {
+      "id": 2,
+      "question": "How many alerts were raised on P-101?",
+      "gold": "SELECT (COUNT(?a) AS ?n) WHERE { ?a a sf:AlertEpisode ; sf:raisedOn ?m . ?m sf:tag \"P-101\" }",
+      "category": "aggregation",
+      "correct": true,
+      "predicted": "SELECT (COUNT(?a) AS ?alerts) WHERE {\n  ?a a sf:AlertEpisode ; sf:raisedOn ?m . ?m sf:tag \"P-101\" .\n}",
+      "error": ""
+    },
+    {
+      "id": 3,
+      "question": "How many alerts did each pump raise?",
+      "gold": "SELECT ?tag (COUNT(?a) AS ?n) WHERE { ?a a sf:AlertEpisode ; sf:raisedOn ?m . ?m sf:tag ?tag } GROUP BY ?tag",
+      "category": "aggregation",
+      "correct": true,
+      "predicted": "SELECT ?tag (COUNT(?a) AS ?alerts) WHERE {\n  ?a a sf:AlertEpisode ; sf:raisedOn ?m . ?m sf:tag ?tag .\n} GROUP BY ?tag ORDER BY DESC(?alerts)",
+      "error": ""
+    },
+    {
+      "id": 4,
+      "question": "How many false alarms were there?",
+      "gold": "SELECT (COUNT(?a) AS ?n) WHERE { ?a a sf:AlertEpisode ; sf:isConfirmed false }",
+      "category": "aggregation",
+      "correct": true,
+      "predicted": "SELECT (COUNT(?a) AS ?falseAlarms) WHERE {\n  ?a a sf:AlertEpisode ; sf:isConfirmed false ; sf:raisedOn ?m . \n}",
+      "error": ""
+    },
+    {
+      "id": 5,
+      "question": "Which pump had the most false alarms?",
+      "gold": "SELECT ?tag (COUNT(?a) AS ?n) WHERE { ?a a sf:AlertEpisode ; sf:isConfirmed false ; sf:raisedOn ?m . ?m sf:tag ?tag } GROUP BY ?tag ORDER BY DESC(?n) LIMIT 1",
+      "category": "aggregation",
+      "correct": true,
+      "predicted": "SELECT ?tag (COUNT(?a) AS ?falseAlarms) WHERE {\n  ?a a sf:AlertEpisode ; sf:isConfirmed false ; sf:raisedOn ?m . ?m sf:tag ?tag .\n} GROUP BY ?tag ORDER BY DESC(?falseAlarms) LIMIT 1",
+      "error": ""
+    },
+    {
+      "id": 6,
+      "question": "List the sensors installed on pump P-202.",
+      "gold": "SELECT ?label WHERE { ?m sf:tag \"P-202\" ; sosa:hosts ?s . ?s rdfs:label ?label }",
+      "category": "lookup",
+      "correct": true,
+      "predicted": "SELECT ?sensor ?property ?unit WHERE {\n  ?m sf:tag \"P-202\" ; sosa:hosts ?s . ?s rdfs:label ?sensor ; sosa:observes ?p ; sf:unit ?unit .\n  ?p rdfs:label ?property .\n} ORDER BY ?sensor",
+      "error": ""
+    },
+    {
+      "id": 7,
+      "question": "Which rules use vibration?",
+      "gold": "SELECT ?rule WHERE { ?r a sf:DiagnosticRule ; rdfs:label ?rule ; sf:involvesProperty sf:Vibration }",
+      "category": "lookup",
+      "correct": true,
+      "predicted": "SELECT ?rule ?condition WHERE {\n  ?r a sf:DiagnosticRule ; rdfs:label ?rule ; sf:condition ?condition ;\n     sf:involvesProperty sf:Vibration .\n} ORDER BY ?rule",
+      "error": ""
+    },
+    {
+      "id": 8,
+      "question": "Which pumps are on line A?",
+      "gold": "SELECT ?tag WHERE { ?m a sf:Pump ; sf:tag ?tag ; sf:partOf sf:LineA }",
+      "category": "lookup",
+      "correct": true,
+      "predicted": "SELECT ?line ?tag WHERE {\n  ?m a sf:Pump ; sf:tag ?tag ; sf:partOf ?l . ?l rdfs:label ?line . FILTER(?l = sf:LineA)\n} ORDER BY ?tag",
+      "error": ""
+    },
+    {
+      "id": 9,
+      "question": "What faults happened on P-201?",
+      "gold": "SELECT DISTINCT ?fault WHERE { ?run sf:monitors ?m ; sf:hasFault ?f . ?m sf:tag \"P-201\" . ?f rdfs:label ?fault }",
+      "category": "lookup",
+      "correct": true,
+      "predicted": "SELECT DISTINCT ?fault WHERE {\n  ?run sf:monitors ?m ; sf:hasFault ?f . ?m sf:tag \"P-201\" . ?f rdfs:label ?fault .\n}",
+      "error": ""
+    },
+    {
+      "id": 10,
+      "question": "How many alerts were raised during cavitation runs?",
+      "gold": "SELECT (COUNT(?a) AS ?n) WHERE { ?a a sf:AlertEpisode ; sf:duringRun ?r . ?r sf:hasFault sf:Cavitation }",
+      "category": "multi-hop",
+      "correct": true,
+      "predicted": "SELECT (COUNT(?a) AS ?alerts) WHERE {\n  ?a a sf:AlertEpisode ; sf:duringRun ?run . ?run sf:hasFault sf:Cavitation .\n}",
+      "error": ""
+    },
+    {
+      "id": 11,
+      "question": "What are the 3 longest alerts?",
+      "gold": "SELECT ?alert ?d WHERE { ?a a sf:AlertEpisode ; rdfs:label ?alert ; sf:durationSeconds ?d } ORDER BY DESC(?d) LIMIT 3",
+      "category": "ranking",
+      "correct": true,
+      "predicted": "SELECT ?alert ?tag ?duration WHERE {\n  ?a a sf:AlertEpisode ; rdfs:label ?alert ; sf:durationSeconds ?duration ; sf:raisedOn ?m .\n  ?m sf:tag ?tag . \n} ORDER BY DESC(?duration) LIMIT 3",
+      "error": ""
+    },
+    {
+      "id": 12,
+      "question": "Which fault type caused the most alerts?",
+      "gold": "SELECT ?fault (COUNT(?a) AS ?n) WHERE { ?a a sf:AlertEpisode ; sf:duringRun ?r . ?r sf:hasFault ?f . ?f rdfs:label ?fault } GROUP BY ?fault ORDER BY DESC(?n) LIMIT 1",
+      "category": "multi-hop",
+      "correct": false,
+      "predicted": "",
+      "error": ""
+    },
+    {
+      "id": 13,
+      "question": "What is the total alert time in seconds on line B?",
+      "gold": "SELECT (SUM(?d) AS ?total) WHERE { ?a a sf:AlertEpisode ; sf:durationSeconds ?d ; sf:raisedOn ?m . ?m sf:partOf sf:LineB }",
+      "category": "multi-hop",
+      "correct": false,
+      "predicted": "",
+      "error": ""
+    },
+    {
+      "id": 14,
+      "question": "Which pumps had no false alarm?",
+      "gold": "SELECT ?tag WHERE { ?m a sf:Pump ; sf:tag ?tag . FILTER NOT EXISTS { ?a sf:raisedOn ?m ; sf:isConfirmed false } }",
+      "category": "negation",
+      "correct": false,
+      "predicted": "SELECT (COUNT(?a) AS ?falseAlarms) WHERE {\n  ?a a sf:AlertEpisode ; sf:isConfirmed false ; sf:raisedOn ?m . \n}",
+      "error": ""
+    },
+    {
+      "id": 15,
+      "question": "Was any alert raised on P-203 explained by rule R3?",
+      "gold": "ASK { ?a sf:raisedOn ?m ; sf:explainedBy sf:Rule_R3 . ?m sf:tag \"P-203\" }",
+      "category": "boolean",
+      "correct": false,
+      "predicted": "SELECT ?rule ?condition (COUNT(?a) AS ?alerts) WHERE {\n  ?r a sf:DiagnosticRule ; rdfs:label ?rule ; sf:condition ?condition .\n  OPTIONAL { ?a sf:explainedBy ?r }\n} GROUP BY ?rule ?condition ORDER BY ?rule",
+      "error": ""
+    },
+    {
+      "id": 16,
+      "question": "What is the rated power of the pumps that had a rotor imbalance?",
+      "gold": "SELECT DISTINCT ?tag ?kw WHERE { ?r sf:monitors ?m ; sf:hasFault sf:RotorImbalance . ?m sf:tag ?tag ; sf:ratedPowerKW ?kw }",
+      "category": "multi-hop",
+      "correct": false,
+      "predicted": "",
+      "error": ""
+    },
+    {
+      "id": 17,
+      "question": "For each rule, what share of its alerts were real faults?",
+      "gold": "SELECT ?rule (AVG(IF(?c, 1.0, 0.0)) AS ?precision) WHERE { ?a sf:explainedBy ?r ; sf:isConfirmed ?c . ?r rdfs:label ?rule } GROUP BY ?rule",
+      "category": "aggregation",
+      "correct": false,
+      "predicted": "SELECT ?rule ?condition (COUNT(?a) AS ?alerts) WHERE {\n  ?r a sf:DiagnosticRule ; rdfs:label ?rule ; sf:condition ?condition .\n  OPTIONAL { ?a sf:explainedBy ?r }\n} GROUP BY ?rule ?condition ORDER BY ?rule",
+      "error": ""
+    },
+    {
+      "id": 18,
+      "question": "How many monitoring runs were done on each pump?",
+      "gold": "SELECT ?tag (COUNT(?r) AS ?n) WHERE { ?r a sf:MonitoringRun ; sf:monitors ?m . ?m sf:tag ?tag } GROUP BY ?tag",
+      "category": "aggregation",
+      "correct": false,
+      "predicted": "",
+      "error": ""
+    },
+    {
+      "id": 19,
+      "question": "Which properties does rule R2 check?",
+      "gold": "SELECT ?prop WHERE { sf:Rule_R2 sf:involvesProperty ?p . ?p rdfs:label ?prop }",
+      "category": "lookup",
+      "correct": false,
+      "predicted": "SELECT ?rule ?condition (COUNT(?a) AS ?alerts) WHERE {\n  ?r a sf:DiagnosticRule ; rdfs:label ?rule ; sf:condition ?condition .\n  OPTIONAL { ?a sf:explainedBy ?r }\n} GROUP BY ?rule ?condition ORDER BY ?rule",
+      "error": ""
+    },
+    {
+      "id": 20,
+      "question": "What is the average peak anomaly score of confirmed alerts?",
+      "gold": "SELECT (AVG(?s) AS ?avg) WHERE { ?a a sf:AlertEpisode ; sf:isConfirmed true ; sf:peakScore ?s }",
+      "category": "aggregation",
+      "correct": false,
+      "predicted": "",
+      "error": ""
+    }
+  ]
+}

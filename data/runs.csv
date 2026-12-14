@@ -1,0 +1,34 @@
+run_id,file,family,description,start_ts,end_ts,duration_s,fault_start_ts
+1,valve1/0.csv,valve1,Valve closed at the pump inlet,2020-03-09 10:14:33,2020-03-09 10:34:32,1147,2020-03-09 10:24:33
+2,valve1/1.csv,valve1,Valve closed at the pump inlet,2020-03-09 10:34:33,2020-03-09 10:54:33,1145,2020-03-09 10:44:33
+3,valve1/2.csv,valve1,Valve closed at the pump inlet,2020-03-09 10:54:34,2020-03-09 11:14:33,1075,2020-03-09 11:05:40
+4,valve1/3.csv,valve1,Valve closed at the pump inlet,2020-03-09 11:14:34,2020-03-09 11:34:35,1148,2020-03-09 11:24:34
+5,valve1/4.csv,valve1,Valve closed at the pump inlet,2020-03-09 11:34:36,2020-03-09 11:54:35,1095,2020-03-09 11:44:36
+6,valve1/5.csv,valve1,Valve closed at the pump inlet,2020-03-09 11:54:36,2020-03-09 12:14:35,1154,2020-03-09 12:04:36
+7,valve1/6.csv,valve1,Valve closed at the pump inlet,2020-03-09 12:14:36,2020-03-09 12:34:35,1154,2020-03-09 12:24:36
+8,valve1/7.csv,valve1,Valve closed at the pump inlet,2020-03-09 12:34:37,2020-03-09 12:54:37,1094,2020-03-09 12:44:37
+9,valve1/8.csv,valve1,Valve closed at the pump inlet,2020-03-09 12:54:39,2020-03-09 13:14:37,1144,2020-03-09 13:04:38
+10,valve1/9.csv,valve1,Valve closed at the pump inlet,2020-03-09 13:14:38,2020-03-09 13:34:38,1148,2020-03-09 13:24:38
+11,valve1/10.csv,valve1,Valve closed at the pump inlet,2020-03-09 13:34:39,2020-03-09 13:54:38,1146,2020-03-09 13:44:39
+12,valve1/11.csv,valve1,Valve closed at the pump inlet,2020-03-09 13:54:39,2020-03-09 14:14:39,1141,2020-03-09 14:04:39
+13,valve1/12.csv,valve1,Valve closed at the pump inlet,2020-03-09 14:14:40,2020-03-09 14:34:40,1140,2020-03-09 14:24:40
+14,valve1/13.csv,valve1,Valve closed at the pump inlet,2020-03-09 14:34:41,2020-03-09 14:54:40,1140,2020-03-09 14:44:41
+15,valve1/14.csv,valve1,Valve closed at the pump inlet,2020-03-09 14:54:41,2020-03-09 15:14:40,1139,2020-03-09 15:04:41
+16,valve1/15.csv,valve1,Valve closed at the pump inlet,2020-03-09 15:14:41,2020-03-09 15:34:41,1150,2020-03-09 15:24:41
+17,valve2/0.csv,valve2,Valve closed at the pump outlet,2020-03-09 15:56:30,2020-03-09 16:16:29,1125,2020-03-09 16:06:30
+18,valve2/1.csv,valve2,Valve closed at the pump outlet,2020-03-09 16:16:30,2020-03-09 16:36:30,1063,2020-03-09 16:26:30
+19,valve2/2.csv,valve2,Valve closed at the pump outlet,2020-03-09 16:36:31,2020-03-09 16:56:30,1129,2020-03-09 16:46:31
+20,valve2/3.csv,valve2,Valve closed at the pump outlet,2020-03-09 16:56:31,2020-03-09 17:14:09,995,2020-03-09 17:06:31
+21,other/1.csv,other,Fluid leaks and additions,2020-03-01 15:44:06,2020-03-01 15:57:06,745,2020-03-01 15:53:50
+22,other/3.csv,other,Fluid leaks and additions,2020-03-01 16:43:54,2020-03-01 17:03:52,1137,2020-03-01 16:53:53
+23,other/4.csv,other,Fluid leaks and additions,2020-03-01 16:59:53,2020-03-01 17:20:49,1191,2020-03-01 17:13:53
+24,other/5.csv,other,Rotor imbalance (sharp),2020-02-08 16:06:48,2020-02-08 16:26:56,1155,2020-02-08 16:16:48
+25,other/6.csv,other,Rotor imbalance (linear),2020-02-08 16:27:09,2020-02-08 16:47:09,1147,2020-02-08 16:37:09
+26,other/7.csv,other,Rotor imbalance (step),2020-02-08 16:47:11,2020-02-08 17:06:12,1090,2020-02-08 16:57:11
+27,other/8.csv,other,Rotor imbalance (dirac),2020-02-08 17:07:11,2020-02-08 17:27:13,1147,2020-02-08 17:17:12
+28,other/9.csv,other,Rotor imbalance (exponential),2020-02-08 17:27:19,2020-02-08 17:47:18,1144,2020-02-08 17:37:18
+29,other/10.csv,other,Slow increase of water in circuit,2020-02-08 17:47:44,2020-02-08 18:11:02,1327,2020-02-08 17:57:44
+30,other/11.csv,other,Sudden increase of water in circuit,2020-02-08 18:10:42,2020-02-08 18:31:36,1190,2020-02-08 18:20:42
+31,other/12.csv,other,Cavitation (inlet valve),2020-02-08 18:34:51,2020-02-08 18:54:54,1048,2020-02-08 18:44:51
+32,other/13.csv,other,Cavitation (outlet valve),2020-02-08 18:47:32,2020-02-08 19:06:26,923,2020-02-08 18:57:29
+33,other/14.csv,other,Fluid temperature increase,2020-02-08 19:16:28,2020-02-08 19:32:19,905,2020-02-08 19:26:28

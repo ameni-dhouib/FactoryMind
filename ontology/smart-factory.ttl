@@ -1,0 +1,71 @@
+@prefix sf:   <http://example.org/smart-factory#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix ssn:  <http://www.w3.org/ns/ssn/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------------------------------------------------------------------------
+# Smart-factory monitoring ontology
+# Extends the W3C SOSA/SSN ontology (https://www.w3.org/TR/vocab-ssn/) with the
+# concepts needed for condition monitoring: plant layout, machines, monitoring
+# runs, fault types, alert episodes and the readable rules that explain them.
+# ---------------------------------------------------------------------------
+
+<http://example.org/smart-factory> a owl:Ontology ;
+    rdfs:label "Smart factory condition-monitoring ontology" ;
+    rdfs:comment "Plant layout, sensors (SOSA/SSN), alerts and diagnostic rules." ;
+    owl:imports <http://www.w3.org/ns/sosa/> .
+
+# ----------------------------------------------------------------- classes ---
+sf:Plant          a owl:Class ; rdfs:label "Plant" .
+sf:ProductionLine a owl:Class ; rdfs:label "Production line" .
+sf:Machine        a owl:Class ; rdfs:subClassOf sosa:Platform ; rdfs:label "Machine" ;
+    rdfs:comment "A machine is a SOSA platform: it hosts sensors." .
+sf:Pump           a owl:Class ; rdfs:subClassOf sf:Machine ; rdfs:label "Pump" .
+
+sf:MonitoringRun  a owl:Class ; rdfs:label "Monitoring run" ;
+    rdfs:comment "A period during which a machine was monitored (one SKAB experiment)." .
+sf:FaultType      a owl:Class ; rdfs:label "Fault type" .
+sf:AlertEpisode   a owl:Class ; rdfs:label "Alert episode" ;
+    rdfs:comment "A group of consecutive alarms raised by an anomaly detector." .
+sf:Detector       a owl:Class ; rdfs:label "Anomaly detector" .
+sf:DiagnosticRule a owl:Class ; rdfs:label "Diagnostic rule" ;
+    rdfs:comment "Human-readable IF/THEN rule explaining why an alert was raised." .
+
+# observable properties are SOSA observable properties
+sf:Vibration         a sosa:ObservableProperty ; rdfs:label "vibration" .
+sf:MotorCurrent      a sosa:ObservableProperty ; rdfs:label "motor current" .
+sf:MotorVoltage      a sosa:ObservableProperty ; rdfs:label "motor voltage" .
+sf:Pressure          a sosa:ObservableProperty ; rdfs:label "pressure" .
+sf:MotorTemperature  a sosa:ObservableProperty ; rdfs:label "motor temperature" .
+sf:FluidTemperature  a sosa:ObservableProperty ; rdfs:label "fluid temperature" .
+sf:FlowRate          a sosa:ObservableProperty ; rdfs:label "flow rate" .
+
+# ------------------------------------------------------- object properties ---
+sf:partOf        a owl:ObjectProperty, owl:TransitiveProperty ; rdfs:label "part of" .
+sf:monitors      a owl:ObjectProperty ; rdfs:domain sf:MonitoringRun ; rdfs:range sf:Machine .
+sf:hasFault      a owl:ObjectProperty ; rdfs:domain sf:MonitoringRun ; rdfs:range sf:FaultType ;
+    rdfs:comment "The fault that actually happened during the run (ground truth)." .
+sf:raisedOn      a owl:ObjectProperty ; rdfs:domain sf:AlertEpisode ; rdfs:range sf:Machine .
+sf:duringRun     a owl:ObjectProperty ; rdfs:domain sf:AlertEpisode ; rdfs:range sf:MonitoringRun .
+sf:detectedBy    a owl:ObjectProperty ; rdfs:domain sf:AlertEpisode ; rdfs:range sf:Detector .
+sf:explainedBy   a owl:ObjectProperty ; rdfs:domain sf:AlertEpisode ; rdfs:range sf:DiagnosticRule .
+sf:involvesProperty a owl:ObjectProperty ; rdfs:domain sf:DiagnosticRule ;
+    rdfs:range sosa:ObservableProperty .
+# also used: sosa:hosts (Machine -> Sensor), sosa:isHostedBy, sosa:observes (Sensor -> property)
+
+# --------------------------------------------------------- data properties ---
+sf:tag              a owl:DatatypeProperty ; rdfs:comment "Plant tag, e.g. P-101" .
+sf:unit             a owl:DatatypeProperty ; rdfs:domain sosa:Sensor .
+sf:ratedPowerKW     a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+sf:installationDate a owl:DatatypeProperty ; rdfs:range xsd:date .
+sf:startTime        a owl:DatatypeProperty ; rdfs:range xsd:dateTime .
+sf:endTime          a owl:DatatypeProperty ; rdfs:range xsd:dateTime .
+sf:faultStartTime   a owl:DatatypeProperty ; rdfs:range xsd:dateTime .
+sf:durationSeconds  a owl:DatatypeProperty ; rdfs:range xsd:integer .
+sf:peakScore        a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+sf:isConfirmed      a owl:DatatypeProperty ; rdfs:range xsd:boolean ;
+    rdfs:comment "true if the alert overlaps a real fault, false if it is a false alarm." .
+sf:condition        a owl:DatatypeProperty ; rdfs:domain sf:DiagnosticRule .

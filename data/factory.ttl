@@ -1,0 +1,2112 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sf: <http://example.org/smart-factory#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sf:Alert_AL_0001 a sf:AlertEpisode ;
+    rdfs:label "AL-0001" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 489 ;
+    sf:duringRun sf:Run_01 ;
+    sf:endTime "2020-03-09T10:34:32"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 5.739 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:26:02"^^xsd:dateTime .
+
+sf:Alert_AL_0002 a sf:AlertEpisode ;
+    rdfs:label "AL-0002" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 6 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:47:20"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.328 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:47:15"^^xsd:dateTime .
+
+sf:Alert_AL_0003 a sf:AlertEpisode ;
+    rdfs:label "AL-0003" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 1 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:47:52"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.395 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:47:52"^^xsd:dateTime .
+
+sf:Alert_AL_0004 a sf:AlertEpisode ;
+    rdfs:label "AL-0004" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 13 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:48:21"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.922 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:48:09"^^xsd:dateTime .
+
+sf:Alert_AL_0005 a sf:AlertEpisode ;
+    rdfs:label "AL-0005" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 45 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:49:14"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.88 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:48:28"^^xsd:dateTime .
+
+sf:Alert_AL_0006 a sf:AlertEpisode ;
+    rdfs:label "AL-0006" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 1 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:49:43"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.335 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:49:43"^^xsd:dateTime .
+
+sf:Alert_AL_0007 a sf:AlertEpisode ;
+    rdfs:label "AL-0007" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 2 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:49:52"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.411 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:49:51"^^xsd:dateTime .
+
+sf:Alert_AL_0008 a sf:AlertEpisode ;
+    rdfs:label "AL-0008" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 1 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:50:11"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.411 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:50:11"^^xsd:dateTime .
+
+sf:Alert_AL_0009 a sf:AlertEpisode ;
+    rdfs:label "AL-0009" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 24 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:50:48"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.002 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:50:24"^^xsd:dateTime .
+
+sf:Alert_AL_0010 a sf:AlertEpisode ;
+    rdfs:label "AL-0010" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 6 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:52:48"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.447 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:52:43"^^xsd:dateTime .
+
+sf:Alert_AL_0011 a sf:AlertEpisode ;
+    rdfs:label "AL-0011" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 5 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:53:05"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.488 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:53:01"^^xsd:dateTime .
+
+sf:Alert_AL_0012 a sf:AlertEpisode ;
+    rdfs:label "AL-0012" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 25 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:53:45"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 17.341 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:53:19"^^xsd:dateTime .
+
+sf:Alert_AL_0013 a sf:AlertEpisode ;
+    rdfs:label "AL-0013" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 10 ;
+    sf:duringRun sf:Run_02 ;
+    sf:endTime "2020-03-09T10:54:01"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.498 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:53:52"^^xsd:dateTime .
+
+sf:Alert_AL_0014 a sf:AlertEpisode ;
+    rdfs:label "AL-0014" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 164 ;
+    sf:duringRun sf:Run_03 ;
+    sf:endTime "2020-03-09T11:05:51"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 3.686 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:01:45"^^xsd:dateTime .
+
+sf:Alert_AL_0015 a sf:AlertEpisode ;
+    rdfs:label "AL-0015" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 20 ;
+    sf:duringRun sf:Run_03 ;
+    sf:endTime "2020-03-09T11:06:20"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.781 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:05:59"^^xsd:dateTime .
+
+sf:Alert_AL_0016 a sf:AlertEpisode ;
+    rdfs:label "AL-0016" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 19 ;
+    sf:duringRun sf:Run_03 ;
+    sf:endTime "2020-03-09T11:06:59"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.711 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:06:41"^^xsd:dateTime .
+
+sf:Alert_AL_0017 a sf:AlertEpisode ;
+    rdfs:label "AL-0017" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 21 ;
+    sf:duringRun sf:Run_03 ;
+    sf:endTime "2020-03-09T11:07:29"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.127 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:07:08"^^xsd:dateTime .
+
+sf:Alert_AL_0018 a sf:AlertEpisode ;
+    rdfs:label "AL-0018" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 4 ;
+    sf:duringRun sf:Run_03 ;
+    sf:endTime "2020-03-09T11:07:40"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.812 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:07:37"^^xsd:dateTime .
+
+sf:Alert_AL_0019 a sf:AlertEpisode ;
+    rdfs:label "AL-0019" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 1 ;
+    sf:duringRun sf:Run_03 ;
+    sf:endTime "2020-03-09T11:07:54"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.264 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:07:54"^^xsd:dateTime .
+
+sf:Alert_AL_0020 a sf:AlertEpisode ;
+    rdfs:label "AL-0020" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 9 ;
+    sf:duringRun sf:Run_03 ;
+    sf:endTime "2020-03-09T11:08:14"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.73 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:08:06"^^xsd:dateTime .
+
+sf:Alert_AL_0021 a sf:AlertEpisode ;
+    rdfs:label "AL-0021" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 317 ;
+    sf:duringRun sf:Run_03 ;
+    sf:endTime "2020-03-09T11:14:28"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 4.21 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:08:57"^^xsd:dateTime .
+
+sf:Alert_AL_0022 a sf:AlertEpisode ;
+    rdfs:label "AL-0022" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 105 ;
+    sf:duringRun sf:Run_04 ;
+    sf:endTime "2020-03-09T11:27:33"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.877 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:25:44"^^xsd:dateTime .
+
+sf:Alert_AL_0023 a sf:AlertEpisode ;
+    rdfs:label "AL-0023" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 54 ;
+    sf:duringRun sf:Run_04 ;
+    sf:endTime "2020-03-09T11:28:35"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.077 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:27:39"^^xsd:dateTime .
+
+sf:Alert_AL_0024 a sf:AlertEpisode ;
+    rdfs:label "AL-0024" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 1 ;
+    sf:duringRun sf:Run_04 ;
+    sf:endTime "2020-03-09T11:28:51"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.28 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:28:51"^^xsd:dateTime .
+
+sf:Alert_AL_0025 a sf:AlertEpisode ;
+    rdfs:label "AL-0025" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 30 ;
+    sf:duringRun sf:Run_04 ;
+    sf:endTime "2020-03-09T11:29:29"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.141 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:28:59"^^xsd:dateTime .
+
+sf:Alert_AL_0026 a sf:AlertEpisode ;
+    rdfs:label "AL-0026" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 24 ;
+    sf:duringRun sf:Run_04 ;
+    sf:endTime "2020-03-09T11:30:00"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.033 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:29:36"^^xsd:dateTime .
+
+sf:Alert_AL_0027 a sf:AlertEpisode ;
+    rdfs:label "AL-0027" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 24 ;
+    sf:duringRun sf:Run_04 ;
+    sf:endTime "2020-03-09T11:30:37"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.225 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:30:13"^^xsd:dateTime .
+
+sf:Alert_AL_0028 a sf:AlertEpisode ;
+    rdfs:label "AL-0028" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 10 ;
+    sf:duringRun sf:Run_05 ;
+    sf:endTime "2020-03-09T11:50:39"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.61 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:50:30"^^xsd:dateTime .
+
+sf:Alert_AL_0029 a sf:AlertEpisode ;
+    rdfs:label "AL-0029" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 25 ;
+    sf:duringRun sf:Run_05 ;
+    sf:endTime "2020-03-09T11:52:03"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.58 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:51:38"^^xsd:dateTime .
+
+sf:Alert_AL_0030 a sf:AlertEpisode ;
+    rdfs:label "AL-0030" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 36 ;
+    sf:duringRun sf:Run_05 ;
+    sf:endTime "2020-03-09T11:52:55"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.816 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:52:18"^^xsd:dateTime .
+
+sf:Alert_AL_0031 a sf:AlertEpisode ;
+    rdfs:label "AL-0031" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 83 ;
+    sf:duringRun sf:Run_05 ;
+    sf:endTime "2020-03-09T11:54:35"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 3.777 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:53:09"^^xsd:dateTime .
+
+sf:Alert_AL_0032 a sf:AlertEpisode ;
+    rdfs:label "AL-0032" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 305 ;
+    sf:duringRun sf:Run_06 ;
+    sf:endTime "2020-03-09T12:10:51"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 5.5 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:05:34"^^xsd:dateTime .
+
+sf:Alert_AL_0033 a sf:AlertEpisode ;
+    rdfs:label "AL-0033" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 4 ;
+    sf:duringRun sf:Run_06 ;
+    sf:endTime "2020-03-09T12:11:31"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.528 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:11:27"^^xsd:dateTime .
+
+sf:Alert_AL_0034 a sf:AlertEpisode ;
+    rdfs:label "AL-0034" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 1 ;
+    sf:duringRun sf:Run_06 ;
+    sf:endTime "2020-03-09T12:12:02"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.345 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:12:02"^^xsd:dateTime .
+
+sf:Alert_AL_0035 a sf:AlertEpisode ;
+    rdfs:label "AL-0035" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 1 ;
+    sf:duringRun sf:Run_06 ;
+    sf:endTime "2020-03-09T12:12:50"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.462 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:12:50"^^xsd:dateTime .
+
+sf:Alert_AL_0036 a sf:AlertEpisode ;
+    rdfs:label "AL-0036" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 16 ;
+    sf:duringRun sf:Run_06 ;
+    sf:endTime "2020-03-09T12:13:25"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.234 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:13:09"^^xsd:dateTime .
+
+sf:Alert_AL_0037 a sf:AlertEpisode ;
+    rdfs:label "AL-0037" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 9 ;
+    sf:duringRun sf:Run_06 ;
+    sf:endTime "2020-03-09T12:13:47"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.878 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:13:38"^^xsd:dateTime .
+
+sf:Alert_AL_0038 a sf:AlertEpisode ;
+    rdfs:label "AL-0038" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 6 ;
+    sf:duringRun sf:Run_06 ;
+    sf:endTime "2020-03-09T12:13:59"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.582 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:13:54"^^xsd:dateTime .
+
+sf:Alert_AL_0039 a sf:AlertEpisode ;
+    rdfs:label "AL-0039" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 11 ;
+    sf:duringRun sf:Run_07 ;
+    sf:endTime "2020-03-09T12:23:28"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.582 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:23:18"^^xsd:dateTime .
+
+sf:Alert_AL_0040 a sf:AlertEpisode ;
+    rdfs:label "AL-0040" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 5 ;
+    sf:duringRun sf:Run_07 ;
+    sf:endTime "2020-03-09T12:28:25"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.424 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:28:20"^^xsd:dateTime .
+
+sf:Alert_AL_0041 a sf:AlertEpisode ;
+    rdfs:label "AL-0041" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 28 ;
+    sf:duringRun sf:Run_07 ;
+    sf:endTime "2020-03-09T12:29:15"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.826 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:28:46"^^xsd:dateTime .
+
+sf:Alert_AL_0042 a sf:AlertEpisode ;
+    rdfs:label "AL-0042" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 54 ;
+    sf:duringRun sf:Run_07 ;
+    sf:endTime "2020-03-09T12:30:17"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.987 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:29:22"^^xsd:dateTime .
+
+sf:Alert_AL_0043 a sf:AlertEpisode ;
+    rdfs:label "AL-0043" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 244 ;
+    sf:duringRun sf:Run_07 ;
+    sf:endTime "2020-03-09T12:34:35"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 5.921 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:30:23"^^xsd:dateTime .
+
+sf:Alert_AL_0044 a sf:AlertEpisode ;
+    rdfs:label "AL-0044" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 301 ;
+    sf:duringRun sf:Run_08 ;
+    sf:endTime "2020-03-09T12:50:50"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 8.258 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:45:39"^^xsd:dateTime .
+
+sf:Alert_AL_0045 a sf:AlertEpisode ;
+    rdfs:label "AL-0045" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 405 ;
+    sf:duringRun sf:Run_09 ;
+    sf:endTime "2020-03-09T13:11:48"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 3.121 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:04:44"^^xsd:dateTime .
+
+sf:Alert_AL_0046 a sf:AlertEpisode ;
+    rdfs:label "AL-0046" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 24 ;
+    sf:duringRun sf:Run_09 ;
+    sf:endTime "2020-03-09T13:12:46"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.186 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:12:22"^^xsd:dateTime .
+
+sf:Alert_AL_0047 a sf:AlertEpisode ;
+    rdfs:label "AL-0047" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 7 ;
+    sf:duringRun sf:Run_09 ;
+    sf:endTime "2020-03-09T13:13:15"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.578 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:13:09"^^xsd:dateTime .
+
+sf:Alert_AL_0048 a sf:AlertEpisode ;
+    rdfs:label "AL-0048" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 9 ;
+    sf:duringRun sf:Run_09 ;
+    sf:endTime "2020-03-09T13:13:31"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.886 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:13:22"^^xsd:dateTime .
+
+sf:Alert_AL_0049 a sf:AlertEpisode ;
+    rdfs:label "AL-0049" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 3 ;
+    sf:duringRun sf:Run_10 ;
+    sf:endTime "2020-03-09T13:23:20"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.408 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:23:18"^^xsd:dateTime .
+
+sf:Alert_AL_0050 a sf:AlertEpisode ;
+    rdfs:label "AL-0050" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 5 ;
+    sf:duringRun sf:Run_10 ;
+    sf:endTime "2020-03-09T13:23:31"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.561 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:23:27"^^xsd:dateTime .
+
+sf:Alert_AL_0051 a sf:AlertEpisode ;
+    rdfs:label "AL-0051" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 3 ;
+    sf:duringRun sf:Run_10 ;
+    sf:endTime "2020-03-09T13:24:09"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.28 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:24:07"^^xsd:dateTime .
+
+sf:Alert_AL_0052 a sf:AlertEpisode ;
+    rdfs:label "AL-0052" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 10 ;
+    sf:duringRun sf:Run_10 ;
+    sf:endTime "2020-03-09T13:24:44"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.866 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:24:35"^^xsd:dateTime .
+
+sf:Alert_AL_0053 a sf:AlertEpisode ;
+    rdfs:label "AL-0053" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 330 ;
+    sf:duringRun sf:Run_10 ;
+    sf:endTime "2020-03-09T13:31:09"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 30.365 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:25:24"^^xsd:dateTime .
+
+sf:Alert_AL_0054 a sf:AlertEpisode ;
+    rdfs:label "AL-0054" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 7 ;
+    sf:duringRun sf:Run_10 ;
+    sf:endTime "2020-03-09T13:31:29"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.774 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:31:23"^^xsd:dateTime .
+
+sf:Alert_AL_0055 a sf:AlertEpisode ;
+    rdfs:label "AL-0055" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 25 ;
+    sf:duringRun sf:Run_10 ;
+    sf:endTime "2020-03-09T13:32:00"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.707 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:31:35"^^xsd:dateTime .
+
+sf:Alert_AL_0056 a sf:AlertEpisode ;
+    rdfs:label "AL-0056" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 97 ;
+    sf:duringRun sf:Run_10 ;
+    sf:endTime "2020-03-09T13:34:38"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 4.341 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:32:58"^^xsd:dateTime .
+
+sf:Alert_AL_0057 a sf:AlertEpisode ;
+    rdfs:label "AL-0057" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 8 ;
+    sf:duringRun sf:Run_11 ;
+    sf:endTime "2020-03-09T13:44:10"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 3.27 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:44:02"^^xsd:dateTime .
+
+sf:Alert_AL_0058 a sf:AlertEpisode ;
+    rdfs:label "AL-0058" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 310 ;
+    sf:duringRun sf:Run_11 ;
+    sf:endTime "2020-03-09T13:51:07"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 5.398 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:45:44"^^xsd:dateTime .
+
+sf:Alert_AL_0059 a sf:AlertEpisode ;
+    rdfs:label "AL-0059" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 299 ;
+    sf:duringRun sf:Run_12 ;
+    sf:endTime "2020-03-09T14:10:54"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 26.075 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:05:39"^^xsd:dateTime .
+
+sf:Alert_AL_0060 a sf:AlertEpisode ;
+    rdfs:label "AL-0060" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 5 ;
+    sf:duringRun sf:Run_12 ;
+    sf:endTime "2020-03-09T14:12:16"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.301 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:12:12"^^xsd:dateTime .
+
+sf:Alert_AL_0061 a sf:AlertEpisode ;
+    rdfs:label "AL-0061" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 3 ;
+    sf:duringRun sf:Run_12 ;
+    sf:endTime "2020-03-09T14:12:44"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.458 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:12:42"^^xsd:dateTime .
+
+sf:Alert_AL_0062 a sf:AlertEpisode ;
+    rdfs:label "AL-0062" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 572 ;
+    sf:duringRun sf:Run_13 ;
+    sf:endTime "2020-03-09T14:32:31"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 16.526 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:22:29"^^xsd:dateTime .
+
+sf:Alert_AL_0063 a sf:AlertEpisode ;
+    rdfs:label "AL-0063" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 25 ;
+    sf:duringRun sf:Run_13 ;
+    sf:endTime "2020-03-09T14:34:01"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.288 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:33:36"^^xsd:dateTime .
+
+sf:Alert_AL_0064 a sf:AlertEpisode ;
+    rdfs:label "AL-0064" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 6 ;
+    sf:duringRun sf:Run_13 ;
+    sf:endTime "2020-03-09T14:34:12"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.755 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:34:07"^^xsd:dateTime .
+
+sf:Alert_AL_0065 a sf:AlertEpisode ;
+    rdfs:label "AL-0065" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 20 ;
+    sf:duringRun sf:Run_13 ;
+    sf:endTime "2020-03-09T14:34:40"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 3.873 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:34:20"^^xsd:dateTime .
+
+sf:Alert_AL_0066 a sf:AlertEpisode ;
+    rdfs:label "AL-0066" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 2 ;
+    sf:duringRun sf:Run_14 ;
+    sf:endTime "2020-03-09T14:42:52"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.287 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:42:51"^^xsd:dateTime .
+
+sf:Alert_AL_0067 a sf:AlertEpisode ;
+    rdfs:label "AL-0067" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 325 ;
+    sf:duringRun sf:Run_14 ;
+    sf:endTime "2020-03-09T14:51:07"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 64.735 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:45:25"^^xsd:dateTime .
+
+sf:Alert_AL_0068 a sf:AlertEpisode ;
+    rdfs:label "AL-0068" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 307 ;
+    sf:duringRun sf:Run_15 ;
+    sf:endTime "2020-03-09T15:11:06"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 11.818 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T15:05:44"^^xsd:dateTime .
+
+sf:Alert_AL_0069 a sf:AlertEpisode ;
+    rdfs:label "AL-0069" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 380 ;
+    sf:duringRun sf:Run_16 ;
+    sf:endTime "2020-03-09T15:30:58"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 95.806 ;
+    sf:raisedOn sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T15:24:23"^^xsd:dateTime .
+
+sf:Alert_AL_0070 a sf:AlertEpisode ;
+    rdfs:label "AL-0070" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 312 ;
+    sf:duringRun sf:Run_17 ;
+    sf:endTime "2020-03-09T16:16:29"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 10.624 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:10:58"^^xsd:dateTime .
+
+sf:Alert_AL_0071 a sf:AlertEpisode ;
+    rdfs:label "AL-0071" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 237 ;
+    sf:duringRun sf:Run_18 ;
+    sf:endTime "2020-03-09T16:32:45"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 6.744 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:27:29"^^xsd:dateTime .
+
+sf:Alert_AL_0072 a sf:AlertEpisode ;
+    rdfs:label "AL-0072" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 4 ;
+    sf:duringRun sf:Run_18 ;
+    sf:endTime "2020-03-09T16:33:34"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.298 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:33:31"^^xsd:dateTime .
+
+sf:Alert_AL_0073 a sf:AlertEpisode ;
+    rdfs:label "AL-0073" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 4 ;
+    sf:duringRun sf:Run_18 ;
+    sf:endTime "2020-03-09T16:33:56"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.331 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:33:53"^^xsd:dateTime .
+
+sf:Alert_AL_0074 a sf:AlertEpisode ;
+    rdfs:label "AL-0074" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 2 ;
+    sf:duringRun sf:Run_18 ;
+    sf:endTime "2020-03-09T16:34:18"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.385 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:34:17"^^xsd:dateTime .
+
+sf:Alert_AL_0075 a sf:AlertEpisode ;
+    rdfs:label "AL-0075" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 1 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:44:31"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.629 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:44:31"^^xsd:dateTime .
+
+sf:Alert_AL_0076 a sf:AlertEpisode ;
+    rdfs:label "AL-0076" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 68 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:45:51"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.64 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:44:40"^^xsd:dateTime .
+
+sf:Alert_AL_0077 a sf:AlertEpisode ;
+    rdfs:label "AL-0077" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 11 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:46:11"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.578 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:46:01"^^xsd:dateTime .
+
+sf:Alert_AL_0078 a sf:AlertEpisode ;
+    rdfs:label "AL-0078" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 9 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:46:30"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.802 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:46:22"^^xsd:dateTime .
+
+sf:Alert_AL_0079 a sf:AlertEpisode ;
+    rdfs:label "AL-0079" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 7 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:47:04"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.706 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:46:58"^^xsd:dateTime .
+
+sf:Alert_AL_0080 a sf:AlertEpisode ;
+    rdfs:label "AL-0080" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 5 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:47:19"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.469 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:47:15"^^xsd:dateTime .
+
+sf:Alert_AL_0081 a sf:AlertEpisode ;
+    rdfs:label "AL-0081" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 27 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:48:03"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.406 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:47:35"^^xsd:dateTime .
+
+sf:Alert_AL_0082 a sf:AlertEpisode ;
+    rdfs:label "AL-0082" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 27 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:48:47"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.168 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:48:19"^^xsd:dateTime .
+
+sf:Alert_AL_0083 a sf:AlertEpisode ;
+    rdfs:label "AL-0083" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 18 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:49:19"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.379 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:49:01"^^xsd:dateTime .
+
+sf:Alert_AL_0084 a sf:AlertEpisode ;
+    rdfs:label "AL-0084" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 183 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:52:44"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 3.243 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:49:31"^^xsd:dateTime .
+
+sf:Alert_AL_0085 a sf:AlertEpisode ;
+    rdfs:label "AL-0085" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 23 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:53:20"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.351 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:52:57"^^xsd:dateTime .
+
+sf:Alert_AL_0086 a sf:AlertEpisode ;
+    rdfs:label "AL-0086" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 33 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:54:11"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.214 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:53:37"^^xsd:dateTime .
+
+sf:Alert_AL_0087 a sf:AlertEpisode ;
+    rdfs:label "AL-0087" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 73 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:55:40"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 3.666 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:54:23"^^xsd:dateTime .
+
+sf:Alert_AL_0088 a sf:AlertEpisode ;
+    rdfs:label "AL-0088" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 39 ;
+    sf:duringRun sf:Run_19 ;
+    sf:endTime "2020-03-09T16:56:30"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.752 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:55:49"^^xsd:dateTime .
+
+sf:Alert_AL_0089 a sf:AlertEpisode ;
+    rdfs:label "AL-0089" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 295 ;
+    sf:duringRun sf:Run_20 ;
+    sf:endTime "2020-03-09T17:12:46"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 12.821 ;
+    sf:raisedOn sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T17:07:33"^^xsd:dateTime .
+
+sf:Alert_AL_0090 a sf:AlertEpisode ;
+    rdfs:label "AL-0090" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 134 ;
+    sf:duringRun sf:Run_21 ;
+    sf:endTime "2020-03-01T15:57:06"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 4.505 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T15:54:47"^^xsd:dateTime .
+
+sf:Alert_AL_0091 a sf:AlertEpisode ;
+    rdfs:label "AL-0091" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 4 ;
+    sf:duringRun sf:Run_22 ;
+    sf:endTime "2020-03-01T16:54:08"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.78 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:54:05"^^xsd:dateTime .
+
+sf:Alert_AL_0092 a sf:AlertEpisode ;
+    rdfs:label "AL-0092" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 12 ;
+    sf:duringRun sf:Run_22 ;
+    sf:endTime "2020-03-01T16:54:41"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.739 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:54:30"^^xsd:dateTime .
+
+sf:Alert_AL_0093 a sf:AlertEpisode ;
+    rdfs:label "AL-0093" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 32 ;
+    sf:duringRun sf:Run_22 ;
+    sf:endTime "2020-03-01T16:55:36"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.622 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:55:04"^^xsd:dateTime .
+
+sf:Alert_AL_0094 a sf:AlertEpisode ;
+    rdfs:label "AL-0094" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 21 ;
+    sf:duringRun sf:Run_22 ;
+    sf:endTime "2020-03-01T16:56:23"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.705 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:56:02"^^xsd:dateTime .
+
+sf:Alert_AL_0095 a sf:AlertEpisode ;
+    rdfs:label "AL-0095" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 4 ;
+    sf:duringRun sf:Run_22 ;
+    sf:endTime "2020-03-01T16:56:57"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.301 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:56:54"^^xsd:dateTime .
+
+sf:Alert_AL_0096 a sf:AlertEpisode ;
+    rdfs:label "AL-0096" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 4 ;
+    sf:duringRun sf:Run_22 ;
+    sf:endTime "2020-03-01T16:57:58"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.397 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:57:55"^^xsd:dateTime .
+
+sf:Alert_AL_0097 a sf:AlertEpisode ;
+    rdfs:label "AL-0097" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 2 ;
+    sf:duringRun sf:Run_22 ;
+    sf:endTime "2020-03-01T16:58:15"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.365 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:58:14"^^xsd:dateTime .
+
+sf:Alert_AL_0098 a sf:AlertEpisode ;
+    rdfs:label "AL-0098" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 5 ;
+    sf:duringRun sf:Run_22 ;
+    sf:endTime "2020-03-01T16:58:51"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.403 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:58:47"^^xsd:dateTime .
+
+sf:Alert_AL_0099 a sf:AlertEpisode ;
+    rdfs:label "AL-0099" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 1 ;
+    sf:duringRun sf:Run_22 ;
+    sf:endTime "2020-03-01T17:01:07"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.261 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T17:01:07"^^xsd:dateTime .
+
+sf:Alert_AL_0100 a sf:AlertEpisode ;
+    rdfs:label "AL-0100" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 314 ;
+    sf:duringRun sf:Run_23 ;
+    sf:endTime "2020-03-01T17:20:18"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 5.627 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T17:14:48"^^xsd:dateTime .
+
+sf:Alert_AL_0101 a sf:AlertEpisode ;
+    rdfs:label "AL-0101" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 12 ;
+    sf:duringRun sf:Run_24 ;
+    sf:endTime "2020-02-08T16:14:13"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.412 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T16:14:02"^^xsd:dateTime .
+
+sf:Alert_AL_0102 a sf:AlertEpisode ;
+    rdfs:label "AL-0102" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 6 ;
+    sf:duringRun sf:Run_24 ;
+    sf:endTime "2020-02-08T16:15:06"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.77 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T16:15:00"^^xsd:dateTime .
+
+sf:Alert_AL_0103 a sf:AlertEpisode ;
+    rdfs:label "AL-0103" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 590 ;
+    sf:duringRun sf:Run_24 ;
+    sf:endTime "2020-02-08T16:26:56"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed true ;
+    sf:peakScore 5527.148 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T16:16:41"^^xsd:dateTime .
+
+sf:Alert_AL_0104 a sf:AlertEpisode ;
+    rdfs:label "AL-0104" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 522 ;
+    sf:duringRun sf:Run_25 ;
+    sf:endTime "2020-02-08T16:46:13"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed true ;
+    sf:peakScore 28345.694 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T16:37:07"^^xsd:dateTime .
+
+sf:Alert_AL_0105 a sf:AlertEpisode ;
+    rdfs:label "AL-0105" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 46 ;
+    sf:duringRun sf:Run_25 ;
+    sf:endTime "2020-02-08T16:47:09"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 3.147 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T16:46:22"^^xsd:dateTime .
+
+sf:Alert_AL_0106 a sf:AlertEpisode ;
+    rdfs:label "AL-0106" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 418 ;
+    sf:duringRun sf:Run_26 ;
+    sf:endTime "2020-02-08T17:04:27"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed true ;
+    sf:peakScore 13776.198 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T16:57:10"^^xsd:dateTime .
+
+sf:Alert_AL_0107 a sf:AlertEpisode ;
+    rdfs:label "AL-0107" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 16 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:16:25"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.448 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:16:10"^^xsd:dateTime .
+
+sf:Alert_AL_0108 a sf:AlertEpisode ;
+    rdfs:label "AL-0108" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 5 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:16:42"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.906 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:16:38"^^xsd:dateTime .
+
+sf:Alert_AL_0109 a sf:AlertEpisode ;
+    rdfs:label "AL-0109" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 5 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:16:54"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.516 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:16:50"^^xsd:dateTime .
+
+sf:Alert_AL_0110 a sf:AlertEpisode ;
+    rdfs:label "AL-0110" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 11 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:17:25"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed true ;
+    sf:peakScore 3325.713 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:17:15"^^xsd:dateTime .
+
+sf:Alert_AL_0111 a sf:AlertEpisode ;
+    rdfs:label "AL-0111" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 107 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:19:49"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 3.577 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:17:58"^^xsd:dateTime .
+
+sf:Alert_AL_0112 a sf:AlertEpisode ;
+    rdfs:label "AL-0112" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 5 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:20:12"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.607 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:20:08"^^xsd:dateTime .
+
+sf:Alert_AL_0113 a sf:AlertEpisode ;
+    rdfs:label "AL-0113" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 24 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:21:21"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.792 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:20:57"^^xsd:dateTime .
+
+sf:Alert_AL_0114 a sf:AlertEpisode ;
+    rdfs:label "AL-0114" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 2 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:21:37"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 1.516 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:21:36"^^xsd:dateTime .
+
+sf:Alert_AL_0115 a sf:AlertEpisode ;
+    rdfs:label "AL-0115" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 13 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:21:56"^^xsd:dateTime ;
+    sf:isConfirmed true ;
+    sf:peakScore 2.603 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:21:43"^^xsd:dateTime .
+
+sf:Alert_AL_0116 a sf:AlertEpisode ;
+    rdfs:label "AL-0116" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 275 ;
+    sf:duringRun sf:Run_27 ;
+    sf:endTime "2020-02-08T17:27:13"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed false ;
+    sf:peakScore 8999.138 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:22:26"^^xsd:dateTime .
+
+sf:Alert_AL_0117 a sf:AlertEpisode ;
+    rdfs:label "AL-0117" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 570 ;
+    sf:duringRun sf:Run_28 ;
+    sf:endTime "2020-02-08T17:47:18"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 8827.378 ;
+    sf:raisedOn sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:37:20"^^xsd:dateTime .
+
+sf:Alert_AL_0118 a sf:AlertEpisode ;
+    rdfs:label "AL-0118" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 3 ;
+    sf:duringRun sf:Run_29 ;
+    sf:endTime "2020-02-08T17:56:20"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.553 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-02-08T17:56:18"^^xsd:dateTime .
+
+sf:Alert_AL_0119 a sf:AlertEpisode ;
+    rdfs:label "AL-0119" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 753 ;
+    sf:duringRun sf:Run_29 ;
+    sf:endTime "2020-02-08T18:11:02"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed true ;
+    sf:peakScore 65.203 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-02-08T17:57:49"^^xsd:dateTime .
+
+sf:Alert_AL_0120 a sf:AlertEpisode ;
+    rdfs:label "AL-0120" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 2 ;
+    sf:duringRun sf:Run_30 ;
+    sf:endTime "2020-02-08T18:20:24"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.399 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-02-08T18:20:23"^^xsd:dateTime .
+
+sf:Alert_AL_0121 a sf:AlertEpisode ;
+    rdfs:label "AL-0121" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 615 ;
+    sf:duringRun sf:Run_30 ;
+    sf:endTime "2020-02-08T18:31:36"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed true ;
+    sf:peakScore 12.462 ;
+    sf:raisedOn sf:Pump_P_201 ;
+    sf:startTime "2020-02-08T18:20:47"^^xsd:dateTime .
+
+sf:Alert_AL_0122 a sf:AlertEpisode ;
+    rdfs:label "AL-0122" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 304 ;
+    sf:duringRun sf:Run_31 ;
+    sf:endTime "2020-02-08T18:53:02"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R1 ;
+    sf:isConfirmed true ;
+    sf:peakScore 4079.265 ;
+    sf:raisedOn sf:Pump_P_203 ;
+    sf:startTime "2020-02-08T18:46:05"^^xsd:dateTime .
+
+sf:Alert_AL_0123 a sf:AlertEpisode ;
+    rdfs:label "AL-0123" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 100 ;
+    sf:duringRun sf:Run_31 ;
+    sf:endTime "2020-02-08T18:54:54"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R2 ;
+    sf:isConfirmed false ;
+    sf:peakScore 2.754 ;
+    sf:raisedOn sf:Pump_P_203 ;
+    sf:startTime "2020-02-08T18:53:09"^^xsd:dateTime .
+
+sf:Alert_AL_0124 a sf:AlertEpisode ;
+    rdfs:label "AL-0124" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 3 ;
+    sf:duringRun sf:Run_33 ;
+    sf:endTime "2020-02-08T19:23:59"^^xsd:dateTime ;
+    sf:isConfirmed false ;
+    sf:peakScore 1.486 ;
+    sf:raisedOn sf:Pump_P_203 ;
+    sf:startTime "2020-02-08T19:23:57"^^xsd:dateTime .
+
+sf:Alert_AL_0125 a sf:AlertEpisode ;
+    rdfs:label "AL-0125" ;
+    sf:detectedBy sf:Detector_Autoencoder ;
+    sf:durationSeconds 328 ;
+    sf:duringRun sf:Run_33 ;
+    sf:endTime "2020-02-08T19:32:19"^^xsd:dateTime ;
+    sf:explainedBy sf:Rule_R3 ;
+    sf:isConfirmed true ;
+    sf:peakScore 11227.985 ;
+    sf:raisedOn sf:Pump_P_203 ;
+    sf:startTime "2020-02-08T19:26:34"^^xsd:dateTime .
+
+sf:Run_32 a sf:MonitoringRun ;
+    rdfs:label "Run 32: Cavitation (outlet valve)" ;
+    sf:durationSeconds 923 ;
+    sf:endTime "2020-02-08T19:06:26"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T18:57:29"^^xsd:dateTime ;
+    sf:hasFault sf:Cavitation ;
+    sf:monitors sf:Pump_P_203 ;
+    sf:startTime "2020-02-08T18:47:32"^^xsd:dateTime .
+
+sf:FluidHeating a sf:FaultType ;
+    rdfs:label "fluid heating" .
+
+sf:Run_01 a sf:MonitoringRun ;
+    rdfs:label "Run 01: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1147 ;
+    sf:endTime "2020-03-09T10:34:32"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T10:24:33"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:14:33"^^xsd:dateTime .
+
+sf:Run_08 a sf:MonitoringRun ;
+    rdfs:label "Run 08: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1094 ;
+    sf:endTime "2020-03-09T12:54:37"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T12:44:37"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:34:37"^^xsd:dateTime .
+
+sf:Run_15 a sf:MonitoringRun ;
+    rdfs:label "Run 15: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1139 ;
+    sf:endTime "2020-03-09T15:14:40"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T15:04:41"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:54:41"^^xsd:dateTime .
+
+sf:Run_16 a sf:MonitoringRun ;
+    rdfs:label "Run 16: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1150 ;
+    sf:endTime "2020-03-09T15:34:41"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T15:24:41"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T15:14:41"^^xsd:dateTime .
+
+sf:Run_17 a sf:MonitoringRun ;
+    rdfs:label "Run 17: Valve closed at the pump outlet" ;
+    sf:durationSeconds 1125 ;
+    sf:endTime "2020-03-09T16:16:29"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T16:06:30"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedOutletValve ;
+    sf:monitors sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T15:56:30"^^xsd:dateTime .
+
+sf:Run_20 a sf:MonitoringRun ;
+    rdfs:label "Run 20: Valve closed at the pump outlet" ;
+    sf:durationSeconds 995 ;
+    sf:endTime "2020-03-09T17:14:09"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T17:06:31"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedOutletValve ;
+    sf:monitors sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:56:31"^^xsd:dateTime .
+
+sf:Run_21 a sf:MonitoringRun ;
+    rdfs:label "Run 21: Fluid leaks and additions" ;
+    sf:durationSeconds 745 ;
+    sf:endTime "2020-03-01T15:57:06"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-01T15:53:50"^^xsd:dateTime ;
+    sf:hasFault sf:FluidLeak ;
+    sf:monitors sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T15:44:06"^^xsd:dateTime .
+
+sf:Run_23 a sf:MonitoringRun ;
+    rdfs:label "Run 23: Fluid leaks and additions" ;
+    sf:durationSeconds 1191 ;
+    sf:endTime "2020-03-01T17:20:49"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-01T17:13:53"^^xsd:dateTime ;
+    sf:hasFault sf:FluidLeak ;
+    sf:monitors sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:59:53"^^xsd:dateTime .
+
+sf:Run_26 a sf:MonitoringRun ;
+    rdfs:label "Run 26: Rotor imbalance (step)" ;
+    sf:durationSeconds 1090 ;
+    sf:endTime "2020-02-08T17:06:12"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T16:57:11"^^xsd:dateTime ;
+    sf:hasFault sf:RotorImbalance ;
+    sf:monitors sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T16:47:11"^^xsd:dateTime .
+
+sf:Run_28 a sf:MonitoringRun ;
+    rdfs:label "Run 28: Rotor imbalance (exponential)" ;
+    sf:durationSeconds 1144 ;
+    sf:endTime "2020-02-08T17:47:18"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T17:37:18"^^xsd:dateTime ;
+    sf:hasFault sf:RotorImbalance ;
+    sf:monitors sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:27:19"^^xsd:dateTime .
+
+sf:Sensor_P_101_ACC1 a sosa:Sensor ;
+    rdfs:label "P-101 ACC1 (Accelerometer1RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_101 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_101_ACC2 a sosa:Sensor ;
+    rdfs:label "P-101 ACC2 (Accelerometer2RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_101 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_101_CUR a sosa:Sensor ;
+    rdfs:label "P-101 CUR (Current)" ;
+    sf:unit "A" ;
+    sosa:isHostedBy sf:Pump_P_101 ;
+    sosa:observes sf:MotorCurrent .
+
+sf:Sensor_P_101_FLOW a sosa:Sensor ;
+    rdfs:label "P-101 FLOW (Volume Flow RateRMS)" ;
+    sf:unit "L/min" ;
+    sosa:isHostedBy sf:Pump_P_101 ;
+    sosa:observes sf:FlowRate .
+
+sf:Sensor_P_101_PRES a sosa:Sensor ;
+    rdfs:label "P-101 PRES (Pressure)" ;
+    sf:unit "bar" ;
+    sosa:isHostedBy sf:Pump_P_101 ;
+    sosa:observes sf:Pressure .
+
+sf:Sensor_P_101_TFLU a sosa:Sensor ;
+    rdfs:label "P-101 TFLU (Thermocouple)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_101 ;
+    sosa:observes sf:FluidTemperature .
+
+sf:Sensor_P_101_TMOT a sosa:Sensor ;
+    rdfs:label "P-101 TMOT (Temperature)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_101 ;
+    sosa:observes sf:MotorTemperature .
+
+sf:Sensor_P_101_VOLT a sosa:Sensor ;
+    rdfs:label "P-101 VOLT (Voltage)" ;
+    sf:unit "V" ;
+    sosa:isHostedBy sf:Pump_P_101 ;
+    sosa:observes sf:MotorVoltage .
+
+sf:Sensor_P_102_ACC1 a sosa:Sensor ;
+    rdfs:label "P-102 ACC1 (Accelerometer1RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_102 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_102_ACC2 a sosa:Sensor ;
+    rdfs:label "P-102 ACC2 (Accelerometer2RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_102 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_102_CUR a sosa:Sensor ;
+    rdfs:label "P-102 CUR (Current)" ;
+    sf:unit "A" ;
+    sosa:isHostedBy sf:Pump_P_102 ;
+    sosa:observes sf:MotorCurrent .
+
+sf:Sensor_P_102_FLOW a sosa:Sensor ;
+    rdfs:label "P-102 FLOW (Volume Flow RateRMS)" ;
+    sf:unit "L/min" ;
+    sosa:isHostedBy sf:Pump_P_102 ;
+    sosa:observes sf:FlowRate .
+
+sf:Sensor_P_102_PRES a sosa:Sensor ;
+    rdfs:label "P-102 PRES (Pressure)" ;
+    sf:unit "bar" ;
+    sosa:isHostedBy sf:Pump_P_102 ;
+    sosa:observes sf:Pressure .
+
+sf:Sensor_P_102_TFLU a sosa:Sensor ;
+    rdfs:label "P-102 TFLU (Thermocouple)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_102 ;
+    sosa:observes sf:FluidTemperature .
+
+sf:Sensor_P_102_TMOT a sosa:Sensor ;
+    rdfs:label "P-102 TMOT (Temperature)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_102 ;
+    sosa:observes sf:MotorTemperature .
+
+sf:Sensor_P_102_VOLT a sosa:Sensor ;
+    rdfs:label "P-102 VOLT (Voltage)" ;
+    sf:unit "V" ;
+    sosa:isHostedBy sf:Pump_P_102 ;
+    sosa:observes sf:MotorVoltage .
+
+sf:Sensor_P_201_ACC1 a sosa:Sensor ;
+    rdfs:label "P-201 ACC1 (Accelerometer1RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_201 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_201_ACC2 a sosa:Sensor ;
+    rdfs:label "P-201 ACC2 (Accelerometer2RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_201 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_201_CUR a sosa:Sensor ;
+    rdfs:label "P-201 CUR (Current)" ;
+    sf:unit "A" ;
+    sosa:isHostedBy sf:Pump_P_201 ;
+    sosa:observes sf:MotorCurrent .
+
+sf:Sensor_P_201_FLOW a sosa:Sensor ;
+    rdfs:label "P-201 FLOW (Volume Flow RateRMS)" ;
+    sf:unit "L/min" ;
+    sosa:isHostedBy sf:Pump_P_201 ;
+    sosa:observes sf:FlowRate .
+
+sf:Sensor_P_201_PRES a sosa:Sensor ;
+    rdfs:label "P-201 PRES (Pressure)" ;
+    sf:unit "bar" ;
+    sosa:isHostedBy sf:Pump_P_201 ;
+    sosa:observes sf:Pressure .
+
+sf:Sensor_P_201_TFLU a sosa:Sensor ;
+    rdfs:label "P-201 TFLU (Thermocouple)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_201 ;
+    sosa:observes sf:FluidTemperature .
+
+sf:Sensor_P_201_TMOT a sosa:Sensor ;
+    rdfs:label "P-201 TMOT (Temperature)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_201 ;
+    sosa:observes sf:MotorTemperature .
+
+sf:Sensor_P_201_VOLT a sosa:Sensor ;
+    rdfs:label "P-201 VOLT (Voltage)" ;
+    sf:unit "V" ;
+    sosa:isHostedBy sf:Pump_P_201 ;
+    sosa:observes sf:MotorVoltage .
+
+sf:Sensor_P_202_ACC1 a sosa:Sensor ;
+    rdfs:label "P-202 ACC1 (Accelerometer1RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_202 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_202_ACC2 a sosa:Sensor ;
+    rdfs:label "P-202 ACC2 (Accelerometer2RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_202 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_202_CUR a sosa:Sensor ;
+    rdfs:label "P-202 CUR (Current)" ;
+    sf:unit "A" ;
+    sosa:isHostedBy sf:Pump_P_202 ;
+    sosa:observes sf:MotorCurrent .
+
+sf:Sensor_P_202_FLOW a sosa:Sensor ;
+    rdfs:label "P-202 FLOW (Volume Flow RateRMS)" ;
+    sf:unit "L/min" ;
+    sosa:isHostedBy sf:Pump_P_202 ;
+    sosa:observes sf:FlowRate .
+
+sf:Sensor_P_202_PRES a sosa:Sensor ;
+    rdfs:label "P-202 PRES (Pressure)" ;
+    sf:unit "bar" ;
+    sosa:isHostedBy sf:Pump_P_202 ;
+    sosa:observes sf:Pressure .
+
+sf:Sensor_P_202_TFLU a sosa:Sensor ;
+    rdfs:label "P-202 TFLU (Thermocouple)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_202 ;
+    sosa:observes sf:FluidTemperature .
+
+sf:Sensor_P_202_TMOT a sosa:Sensor ;
+    rdfs:label "P-202 TMOT (Temperature)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_202 ;
+    sosa:observes sf:MotorTemperature .
+
+sf:Sensor_P_202_VOLT a sosa:Sensor ;
+    rdfs:label "P-202 VOLT (Voltage)" ;
+    sf:unit "V" ;
+    sosa:isHostedBy sf:Pump_P_202 ;
+    sosa:observes sf:MotorVoltage .
+
+sf:Sensor_P_203_ACC1 a sosa:Sensor ;
+    rdfs:label "P-203 ACC1 (Accelerometer1RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_203 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_203_ACC2 a sosa:Sensor ;
+    rdfs:label "P-203 ACC2 (Accelerometer2RMS)" ;
+    sf:unit "g" ;
+    sosa:isHostedBy sf:Pump_P_203 ;
+    sosa:observes sf:Vibration .
+
+sf:Sensor_P_203_CUR a sosa:Sensor ;
+    rdfs:label "P-203 CUR (Current)" ;
+    sf:unit "A" ;
+    sosa:isHostedBy sf:Pump_P_203 ;
+    sosa:observes sf:MotorCurrent .
+
+sf:Sensor_P_203_FLOW a sosa:Sensor ;
+    rdfs:label "P-203 FLOW (Volume Flow RateRMS)" ;
+    sf:unit "L/min" ;
+    sosa:isHostedBy sf:Pump_P_203 ;
+    sosa:observes sf:FlowRate .
+
+sf:Sensor_P_203_PRES a sosa:Sensor ;
+    rdfs:label "P-203 PRES (Pressure)" ;
+    sf:unit "bar" ;
+    sosa:isHostedBy sf:Pump_P_203 ;
+    sosa:observes sf:Pressure .
+
+sf:Sensor_P_203_TFLU a sosa:Sensor ;
+    rdfs:label "P-203 TFLU (Thermocouple)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_203 ;
+    sosa:observes sf:FluidTemperature .
+
+sf:Sensor_P_203_TMOT a sosa:Sensor ;
+    rdfs:label "P-203 TMOT (Temperature)" ;
+    sf:unit "degC" ;
+    sosa:isHostedBy sf:Pump_P_203 ;
+    sosa:observes sf:MotorTemperature .
+
+sf:Sensor_P_203_VOLT a sosa:Sensor ;
+    rdfs:label "P-203 VOLT (Voltage)" ;
+    sf:unit "V" ;
+    sosa:isHostedBy sf:Pump_P_203 ;
+    sosa:observes sf:MotorVoltage .
+
+sf:Cavitation a sf:FaultType ;
+    rdfs:label "cavitation" .
+
+sf:LineA a sf:ProductionLine ;
+    rdfs:label "Line A - raw water intake" ;
+    sf:partOf sf:Plant_Demo .
+
+sf:Plant_Demo a sf:Plant ;
+    rdfs:label "Demo water treatment plant" .
+
+sf:Run_11 a sf:MonitoringRun ;
+    rdfs:label "Run 11: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1146 ;
+    sf:endTime "2020-03-09T13:54:38"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T13:44:39"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:34:39"^^xsd:dateTime .
+
+sf:Run_14 a sf:MonitoringRun ;
+    rdfs:label "Run 14: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1140 ;
+    sf:endTime "2020-03-09T14:54:40"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T14:44:41"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:34:41"^^xsd:dateTime .
+
+sf:Run_25 a sf:MonitoringRun ;
+    rdfs:label "Run 25: Rotor imbalance (linear)" ;
+    sf:durationSeconds 1147 ;
+    sf:endTime "2020-02-08T16:47:09"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T16:37:09"^^xsd:dateTime ;
+    sf:hasFault sf:RotorImbalance ;
+    sf:monitors sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T16:27:09"^^xsd:dateTime .
+
+sf:Run_29 a sf:MonitoringRun ;
+    rdfs:label "Run 29: Slow increase of water in circuit" ;
+    sf:durationSeconds 1327 ;
+    sf:endTime "2020-02-08T18:11:02"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T17:57:44"^^xsd:dateTime ;
+    sf:hasFault sf:WaterLevelIncrease ;
+    sf:monitors sf:Pump_P_201 ;
+    sf:startTime "2020-02-08T17:47:44"^^xsd:dateTime .
+
+sf:Run_30 a sf:MonitoringRun ;
+    rdfs:label "Run 30: Sudden increase of water in circuit" ;
+    sf:durationSeconds 1190 ;
+    sf:endTime "2020-02-08T18:31:36"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T18:20:42"^^xsd:dateTime ;
+    sf:hasFault sf:WaterLevelIncrease ;
+    sf:monitors sf:Pump_P_201 ;
+    sf:startTime "2020-02-08T18:10:42"^^xsd:dateTime .
+
+sf:Run_31 a sf:MonitoringRun ;
+    rdfs:label "Run 31: Cavitation (inlet valve)" ;
+    sf:durationSeconds 1048 ;
+    sf:endTime "2020-02-08T18:54:54"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T18:44:51"^^xsd:dateTime ;
+    sf:hasFault sf:Cavitation ;
+    sf:monitors sf:Pump_P_203 ;
+    sf:startTime "2020-02-08T18:34:51"^^xsd:dateTime .
+
+sf:Run_33 a sf:MonitoringRun ;
+    rdfs:label "Run 33: Fluid temperature increase" ;
+    sf:durationSeconds 905 ;
+    sf:endTime "2020-02-08T19:32:19"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T19:26:28"^^xsd:dateTime ;
+    sf:hasFault sf:FluidHeating ;
+    sf:monitors sf:Pump_P_203 ;
+    sf:startTime "2020-02-08T19:16:28"^^xsd:dateTime .
+
+sf:WaterLevelIncrease a sf:FaultType ;
+    rdfs:label "water level increase" .
+
+sf:FluidLeak a sf:FaultType ;
+    rdfs:label "fluid leak" .
+
+sf:LineB a sf:ProductionLine ;
+    rdfs:label "Line B - treated water distribution" ;
+    sf:partOf sf:Plant_Demo .
+
+sf:Run_12 a sf:MonitoringRun ;
+    rdfs:label "Run 12: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1141 ;
+    sf:endTime "2020-03-09T14:14:39"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T14:04:39"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:54:39"^^xsd:dateTime .
+
+sf:Run_24 a sf:MonitoringRun ;
+    rdfs:label "Run 24: Rotor imbalance (sharp)" ;
+    sf:durationSeconds 1155 ;
+    sf:endTime "2020-02-08T16:26:56"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T16:16:48"^^xsd:dateTime ;
+    sf:hasFault sf:RotorImbalance ;
+    sf:monitors sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T16:06:48"^^xsd:dateTime .
+
+sf:ClosedOutletValve a sf:FaultType ;
+    rdfs:label "closed outlet valve" .
+
+sf:Run_05 a sf:MonitoringRun ;
+    rdfs:label "Run 05: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1095 ;
+    sf:endTime "2020-03-09T11:54:35"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T11:44:36"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:34:36"^^xsd:dateTime .
+
+sf:Run_09 a sf:MonitoringRun ;
+    rdfs:label "Run 09: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1144 ;
+    sf:endTime "2020-03-09T13:14:37"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T13:04:38"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:54:39"^^xsd:dateTime .
+
+sf:Run_13 a sf:MonitoringRun ;
+    rdfs:label "Run 13: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1140 ;
+    sf:endTime "2020-03-09T14:34:40"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T14:24:40"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T14:14:40"^^xsd:dateTime .
+
+sf:Run_18 a sf:MonitoringRun ;
+    rdfs:label "Run 18: Valve closed at the pump outlet" ;
+    sf:durationSeconds 1063 ;
+    sf:endTime "2020-03-09T16:36:30"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T16:26:30"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedOutletValve ;
+    sf:monitors sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:16:30"^^xsd:dateTime .
+
+sf:RotorImbalance a sf:FaultType ;
+    rdfs:label "rotor imbalance" .
+
+sf:Run_07 a sf:MonitoringRun ;
+    rdfs:label "Run 07: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1154 ;
+    sf:endTime "2020-03-09T12:34:35"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T12:24:36"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T12:14:36"^^xsd:dateTime .
+
+sf:Run_04 a sf:MonitoringRun ;
+    rdfs:label "Run 04: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1148 ;
+    sf:endTime "2020-03-09T11:34:35"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T11:24:34"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:14:34"^^xsd:dateTime .
+
+sf:Run_06 a sf:MonitoringRun ;
+    rdfs:label "Run 06: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1154 ;
+    sf:endTime "2020-03-09T12:14:35"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T12:04:36"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T11:54:36"^^xsd:dateTime .
+
+sf:Run_03 a sf:MonitoringRun ;
+    rdfs:label "Run 03: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1075 ;
+    sf:endTime "2020-03-09T11:14:33"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T11:05:40"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:54:34"^^xsd:dateTime .
+
+sf:Run_10 a sf:MonitoringRun ;
+    rdfs:label "Run 10: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1148 ;
+    sf:endTime "2020-03-09T13:34:38"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T13:24:38"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T13:14:38"^^xsd:dateTime .
+
+sf:Run_22 a sf:MonitoringRun ;
+    rdfs:label "Run 22: Fluid leaks and additions" ;
+    sf:durationSeconds 1137 ;
+    sf:endTime "2020-03-01T17:03:52"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-01T16:53:53"^^xsd:dateTime ;
+    sf:hasFault sf:FluidLeak ;
+    sf:monitors sf:Pump_P_201 ;
+    sf:startTime "2020-03-01T16:43:54"^^xsd:dateTime .
+
+sf:Run_27 a sf:MonitoringRun ;
+    rdfs:label "Run 27: Rotor imbalance (dirac)" ;
+    sf:durationSeconds 1147 ;
+    sf:endTime "2020-02-08T17:27:13"^^xsd:dateTime ;
+    sf:faultStartTime "2020-02-08T17:17:12"^^xsd:dateTime ;
+    sf:hasFault sf:RotorImbalance ;
+    sf:monitors sf:Pump_P_202 ;
+    sf:startTime "2020-02-08T17:07:11"^^xsd:dateTime .
+
+sf:Rule_R3 a sf:DiagnosticRule ;
+    rdfs:label "R3" ;
+    sf:condition "Volume Flow RateRMS (10 s average deviation) > -4.09 AND Accelerometer2RMS (10 s average deviation) > 1.51 AND Temperature (10 s variability) > 0.15" ;
+    sf:involvesProperty sf:FlowRate,
+        sf:MotorTemperature,
+        sf:Vibration .
+
+sf:Run_02 a sf:MonitoringRun ;
+    rdfs:label "Run 02: Valve closed at the pump inlet" ;
+    sf:durationSeconds 1145 ;
+    sf:endTime "2020-03-09T10:54:33"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T10:44:33"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedInletValve ;
+    sf:monitors sf:Pump_P_101 ;
+    sf:startTime "2020-03-09T10:34:33"^^xsd:dateTime .
+
+sf:Run_19 a sf:MonitoringRun ;
+    rdfs:label "Run 19: Valve closed at the pump outlet" ;
+    sf:durationSeconds 1129 ;
+    sf:endTime "2020-03-09T16:56:30"^^xsd:dateTime ;
+    sf:faultStartTime "2020-03-09T16:46:31"^^xsd:dateTime ;
+    sf:hasFault sf:ClosedOutletValve ;
+    sf:monitors sf:Pump_P_102 ;
+    sf:startTime "2020-03-09T16:36:31"^^xsd:dateTime .
+
+sf:Pump_P_203 a sf:Pump ;
+    rdfs:label "Centrifugal pump P-203" ;
+    sf:installationDate "2021-06-03"^^xsd:date ;
+    sf:partOf sf:LineB ;
+    sf:ratedPowerKW 4.0 ;
+    sf:tag "P-203" ;
+    sosa:hosts sf:Sensor_P_203_ACC1,
+        sf:Sensor_P_203_ACC2,
+        sf:Sensor_P_203_CUR,
+        sf:Sensor_P_203_FLOW,
+        sf:Sensor_P_203_PRES,
+        sf:Sensor_P_203_TFLU,
+        sf:Sensor_P_203_TMOT,
+        sf:Sensor_P_203_VOLT .
+
+sf:ClosedInletValve a sf:FaultType ;
+    rdfs:label "closed inlet valve" .
+
+sf:Rule_R1 a sf:DiagnosticRule ;
+    rdfs:label "R1" ;
+    sf:condition "Volume Flow RateRMS (10 s average deviation) <= -4.09" ;
+    sf:involvesProperty sf:FlowRate .
+
+sf:Pump_P_201 a sf:Pump ;
+    rdfs:label "Centrifugal pump P-201" ;
+    sf:installationDate "2020-01-20"^^xsd:date ;
+    sf:partOf sf:LineB ;
+    sf:ratedPowerKW 7.5 ;
+    sf:tag "P-201" ;
+    sosa:hosts sf:Sensor_P_201_ACC1,
+        sf:Sensor_P_201_ACC2,
+        sf:Sensor_P_201_CUR,
+        sf:Sensor_P_201_FLOW,
+        sf:Sensor_P_201_PRES,
+        sf:Sensor_P_201_TFLU,
+        sf:Sensor_P_201_TMOT,
+        sf:Sensor_P_201_VOLT .
+
+sf:Pump_P_202 a sf:Pump ;
+    rdfs:label "Centrifugal pump P-202" ;
+    sf:installationDate "2020-01-20"^^xsd:date ;
+    sf:partOf sf:LineB ;
+    sf:ratedPowerKW 7.5 ;
+    sf:tag "P-202" ;
+    sosa:hosts sf:Sensor_P_202_ACC1,
+        sf:Sensor_P_202_ACC2,
+        sf:Sensor_P_202_CUR,
+        sf:Sensor_P_202_FLOW,
+        sf:Sensor_P_202_PRES,
+        sf:Sensor_P_202_TFLU,
+        sf:Sensor_P_202_TMOT,
+        sf:Sensor_P_202_VOLT .
+
+sf:Rule_R2 a sf:DiagnosticRule ;
+    rdfs:label "R2" ;
+    sf:condition "Volume Flow RateRMS (10 s average deviation) > -4.09 AND Accelerometer2RMS (10 s average deviation) <= 1.51 AND Thermocouple (10 s average deviation) <= -4.11" ;
+    sf:involvesProperty sf:FlowRate,
+        sf:FluidTemperature,
+        sf:Vibration .
+
+sf:Pump_P_102 a sf:Pump ;
+    rdfs:label "Centrifugal pump P-102" ;
+    sf:installationDate "2019-04-12"^^xsd:date ;
+    sf:partOf sf:LineA ;
+    sf:ratedPowerKW 5.5 ;
+    sf:tag "P-102" ;
+    sosa:hosts sf:Sensor_P_102_ACC1,
+        sf:Sensor_P_102_ACC2,
+        sf:Sensor_P_102_CUR,
+        sf:Sensor_P_102_FLOW,
+        sf:Sensor_P_102_PRES,
+        sf:Sensor_P_102_TFLU,
+        sf:Sensor_P_102_TMOT,
+        sf:Sensor_P_102_VOLT .
+
+sf:Pump_P_101 a sf:Pump ;
+    rdfs:label "Centrifugal pump P-101" ;
+    sf:installationDate "2019-04-12"^^xsd:date ;
+    sf:partOf sf:LineA ;
+    sf:ratedPowerKW 5.5 ;
+    sf:tag "P-101" ;
+    sosa:hosts sf:Sensor_P_101_ACC1,
+        sf:Sensor_P_101_ACC2,
+        sf:Sensor_P_101_CUR,
+        sf:Sensor_P_101_FLOW,
+        sf:Sensor_P_101_PRES,
+        sf:Sensor_P_101_TFLU,
+        sf:Sensor_P_101_TMOT,
+        sf:Sensor_P_101_VOLT .
+
+sf:Detector_Autoencoder a sf:Detector ;
+    rdfs:label "Autoencoder (MLP)" .
+
